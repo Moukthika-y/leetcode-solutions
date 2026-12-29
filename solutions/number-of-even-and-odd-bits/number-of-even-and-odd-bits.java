@@ -14,8 +14,6 @@ class Solution {
             i++;
         }
         int [] d = {e,o};
-        // d[0]=e;
-        // d[1]=o;
         return d;
     }
 }
